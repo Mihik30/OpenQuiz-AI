@@ -1,22 +1,22 @@
 <svg width="820" height="300" viewBox="0 0 820 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Repository traffic graph</title>
-  <desc id="desc">Daily GitHub views and clones for Mihik30/OpenQuiz-AI. Last updated 2026-12-30T10:41:46Z.</desc>
+  <desc id="desc">Daily GitHub views and clones for Mihik30/OpenQuiz-AI. Last updated 2026-12-31T10:50:11Z.</desc>
   <rect width="820" height="300" rx="8" fill="#0f172a"/>
   <text x="32" y="38" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Repository Traffic</text>
-  <text x="32" y="62" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Mihik30/OpenQuiz-AI - 2026-11-30 to 2026-12-29</text>
+  <text x="32" y="62" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Mihik30/OpenQuiz-AI - 2026-12-01 to 2026-12-30</text>
   <line x1="54" y1="220" x2="766" y2="220" stroke="#334155" stroke-width="1"/>
   <line x1="54" y1="88" x2="54" y2="220" stroke="#334155" stroke-width="1"/>
-  <polyline points="54.0,167 78.55,178 103.1,215 127.66,209 152.20999999999998,194 176.76,209 201.31,220 225.86,220 250.41,204 274.97,220 299.52,188 324.07,199 348.62,220 373.17,204 397.72,209 422.28,146 446.83,220 471.38,220 495.93,220 520.48,220 545.03,209 569.59,194 594.14,215 618.69,220 643.24,220 667.79,220 692.34,220 716.9,215 741.45,199 766.0,220" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <polyline points="54.0,88 78.55,199 103.1,146 127.66,199 152.20999999999998,109 176.76,204 201.31,130 225.86,204 250.41,130 274.97,125 299.52,130 324.07,199 348.62,109 373.17,114 397.72,204 422.28,199 446.83,125 471.38,204 495.93,125 520.48,183 545.03,188 569.59,104 594.14,188 618.69,183 643.24,199 667.79,194 692.34,162 716.9,167 741.45,188 766.0,188" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="54.0,172 78.55,214 103.1,208 127.66,190 152.20999999999998,208 176.76,220 201.31,220 225.86,202 250.41,220 274.97,184 299.52,196 324.07,220 348.62,202 373.17,208 397.72,136 422.28,220 446.83,220 471.38,220 495.93,220 520.48,208 545.03,190 569.59,214 594.14,220 618.69,220 643.24,220 667.79,220 692.34,214 716.9,196 741.45,220 766.0,214" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="54.0,196 78.55,136 103.1,196 127.66,94 152.20999999999998,202 176.76,118 201.31,202 225.86,118 250.41,112 274.97,118 299.52,196 324.07,94 348.62,100 373.17,202 397.72,196 422.28,112 446.83,202 471.38,112 495.93,178 520.48,184 545.03,88 569.59,184 594.14,178 618.69,196 643.24,190 667.79,154 692.34,160 716.9,184 741.45,184 766.0,178" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="608" cy="38" r="5" fill="#38bdf8"/>
   <text x="620" y="43" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="13">Views</text>
   <circle cx="682" cy="38" r="5" fill="#34d399"/>
   <text x="694" y="43" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="13">Clones</text>
-  <text x="32" y="252" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">201</text>
-  <text x="32" y="272" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">saved views (116 unique)</text>
-  <text x="272" y="252" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">1890</text>
-  <text x="272" y="272" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">saved clones (1257 unique)</text>
-  <text x="564" y="252" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">207</text>
+  <text x="32" y="252" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">202</text>
+  <text x="32" y="272" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">saved views (117 unique)</text>
+  <text x="272" y="252" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">1897</text>
+  <text x="272" y="272" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">saved clones (1263 unique)</text>
+  <text x="564" y="252" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">208</text>
   <text x="564" y="272" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">saved days</text>
-  <text x="32" y="292" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="11">Updated: 2026-12-30T10:41:46Z</text>
+  <text x="32" y="292" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="11">Updated: 2026-12-31T10:50:11Z</text>
 </svg>
